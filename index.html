@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tint & Ceramic Visualizer — Demo Preview</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Simple, standalone CSS just for header/footer layout -->
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        background: #ffffff;
+        color: #111827;
+      }
+
+      .site-header {
+        background: #000000;
+        color: #ffffff;
+        padding: 0.75rem 1.25rem;
+      }
+
+      .site-header-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .site-header-left {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .site-header-logo {
+        width: 40px;
+        height: 40px;
+        border-radius: 999px;
+        background: #111827;
+        border: 1px solid #4b5563;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 0.8rem;
+      }
+
+      .site-header-text-main {
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .site-header-text-sub {
+        font-size: 0.7rem;
+        color: #9ca3af;
+      }
+
+      .site-header-link {
+        font-size: 0.75rem;
+        text-decoration: none;
+        padding: 0.4rem 0.9rem;
+        border-radius: 999px;
+        background: #2563eb;
+        color: #ffffff;
+        font-weight: 500;
+        white-space: nowrap;
+      }
+
+      .site-header-link:hover {
+        background: #1d4ed8;
+      }
+
+      /* Footer */
+
+      .site-footer {
+        background: #000000;
+        color: #d1d5db;
+        margin-top: 3rem;
+        font-size: 0.75rem;
+      }
+
+      .site-footer-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 1.5rem 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+
+      .footer-columns {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .footer-heading {
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        font-size: 0.68rem;
+        color: #6b7280;
+        margin-bottom: 0.6rem;
+      }
+
+      .footer-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .footer-list li {
+        margin-bottom: 0.3rem;
+      }
+
+      .footer-link {
+        color: #e5e7eb;
+        text-decoration: none;
+      }
+
+      .footer-link:hover {
+        color: #ffffff;
+        text-decoration: underline;
+      }
+
+      .footer-social-row {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        margin-top: 0.4rem;
+      }
+
+      .footer-social-pill {
+        width: 26px;
+        height: 26px;
+        border-radius: 999px;
+        background: #ffffff;
+        color: #000000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.7rem;
+        font-weight: 600;
+      }
+
+      .footer-bottom {
+        border-top: 1px solid #111827;
+        padding-top: 0.75rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+      }
+
+      .footer-bottom-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        align-items: center;
+      }
+
+      .footer-muted {
+        color: #6b7280;
+      }
+
+      @media (min-width: 640px) {
+        .footer-bottom {
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Branded header -->
+    <header class="site-header">
+      <div class="site-header-inner">
+        <div class="site-header-left">
+          <div class="site-header-logo">PD</div>
+          <div>
+            <div class="site-header-text-main">
+              Tint &amp; Ceramic Visualizer (Demo)
+            </div>
+            <div class="site-header-text-sub">
+              AI Tint &amp; Ceramic Preview (Prototype)
+            </div>
+          </div>
+        </div>
+
+        <a
+          href="https://www.portersdetailing.com"
+          target="_blank"
+          rel="noreferrer"
+          class="site-header-link"
+        >
+          Visit main site
+        </a>
+      </div>
+    </header>
+
+    <!-- React app mounts here -->
+    <div id="root"></div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div class="footer-columns">
+          <div>
+            <p class="footer-heading">Explore</p>
+            <ul class="footer-list">
+              <li>
+                <a
+                  class="footer-link"
+                  href="https://www.portersdetailing.com/services/"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer-link"
+                  href="https://www.portersdetailing.com/about/"
+                  >About Us</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="footer-heading">Services</p>
+            <ul class="footer-list">
+              <li>Detailing Packages</li>
+              <li>Ceramic Coatings</li>
+              <li>Paint Correction</li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="footer-heading">Contact</p>
+            <ul class="footer-list">
+              <li>
+                <a
+                  class="footer-link"
+                  href="https://www.portersdetailing.com/contact/"
+                  >Contact Page</a
+                >
+              </li>
+            </ul>
+            <div class="footer-social-row">
+              <span class="footer-social-pill">f</span>
+              <span class="footer-social-pill">G</span>
+              <span class="footer-social-pill">IG</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-muted">
+            © 2025 Tint &amp; Ceramic Visualizer (Demo). All rights
+            reserved.
+          </p>
+          <div class="footer-bottom-row footer-muted">
+            <span>Terms &amp; Conditions</span>
+            <span>•</span>
+            <span>Privacy Policy</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Vite entry -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+

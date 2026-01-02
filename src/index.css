@@ -1,0 +1,44 @@
+/* Import Inter font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Tailwind layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base global styles */
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background-color: white;
+  color: #111827; /* gray-900 */
+}
+/* Global button + typography polish */
+button {
+  background-color: #0A1A4A;
+  color: #ffffff;
+  border-radius: 9999px;
+  padding: 0.6rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background-color: #0c2363;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+h1, h2 {
+  font-weight: 600;
+  color: #0A1A4A;
+}
+
+p {
+  line-height: 1.5;
+}
+
